@@ -2,39 +2,17 @@
 
 ## Main
 
-@article{abdikamalov2020testing,
-  title={Testing the Kerr black hole hypothesis using X-ray reflection spectroscopy and a thin disk model with finite thickness},
-  author={Abdikamalov, Askar B and Ayzenberg, Dimitry and Bambi, Cosimo and Dauser, Thomas and Garcia, Javier A and Nampalliwar, Sourabh and Tripathi, Ashutosh and Zhou, Menglei},
-  journal={The Astrophysical Journal},
-  volume={899},
-  number={1},
-  pages={80},
-  year={2020},
-  publisher={IOP Publishing}
-}
+[Testing the Kerr black hole hypothesis using X-ray reflection spectroscopy and a thin disk model with finite thickness](https://iopscience.iop.org/article/10.3847/1538-4357/aba625/pdf) Askar B. Abdikamalov1,2, Dimitry Ayzenberg1, Cosimo Bambi1 , Thomas Dauser3, Javier A. García4,3, Sourabh Nampalliwar5 ,
+Ashutosh Tripathi1 , and Menglei Zhou
 
-@article{taylor2018exploring,
-  title={Exploring the effects of disk thickness on the black hole reflection spectrum},
-  author={Taylor, Corbin and Reynolds, Christopher S},
-  journal={The Astrophysical Journal},
-  volume={855},
-  number={2},
-  pages={120},
-  year={2018},
-  publisher={IOP Publishing}
-}
+[Exploring the Effects of Disk Thickness on the Black Hole Reflection Spectrum](https://iopscience.iop.org/article/10.3847/1538-4357/aaad63/pdf),
+Taylor, Corbin and Reynolds, Christopher S
 
-@article{johannsen2013regular,
-  title={Regular black hole metric with three constants of motion},
-  author={Johannsen, Tim},
-  journal={Physical Review D},
-  volume={88},
-  number={4},
-  pages={044002},
-  year={2013},
-  publisher={APS}
-}
+[Regular black hole metric with three constants of motion](https://journals.aps.org/prd/pdf/10.1103/PhysRevD.88.044002)},
+Johannsen, Tim
 
+[X-ray probes of black hole accretion disks for testing the no-hair theorem](https://arxiv.org/pdf/1501.02815),
+Johannsen, Tim
 
 ## Used in the Masters thesis
 
@@ -236,17 +214,6 @@
   pages={1694--1708},
   year={2013},
   publisher={Oxford University Press}
-}
-
-@article{johannsen2014x,
-  title={X-ray probes of black hole accretion disks for testing the no-hair theorem},
-  author={Johannsen, Tim},
-  journal={Physical Review D},
-  volume={90},
-  number={6},
-  pages={064002},
-  year={2014},
-  publisher={APS}
 }
 
 @article{johannsen2013testing,
