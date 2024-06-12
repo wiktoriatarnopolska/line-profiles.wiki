@@ -9,7 +9,7 @@ Ashutosh Tripathi1 , and Menglei Zhou
 [Exploring the Effects of Disk Thickness on the Black Hole Reflection Spectrum](https://iopscience.iop.org/article/10.3847/1538-4357/aaad63/pdf),
 Taylor, Corbin and Reynolds, Christopher S
 
-[Regular black hole metric with three constants of motion](https://journals.aps.org/prd/pdf/10.1103/PhysRevD.88.044002)},
+[Regular black hole metric with three constants of motion](https://journals.aps.org/prd/pdf/10.1103/PhysRevD.88.044002),
 Johannsen, Tim
 
 [X-ray probes of black hole accretion disks for testing the no-hair theorem](https://arxiv.org/pdf/1501.02815),
